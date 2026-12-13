@@ -2,7 +2,7 @@
 
 ### 👋 Hi, Welcome to my GitHub Profile!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2400&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=640&lines=%3E+root%40matrix%3A~%23+init+cyber_ai_core...;%3E+%5BOK%5D+linux+%2B+python+modules+loaded;%3E+status%3A+coding+%7C+sec+%7C+ai+online" alt="Matrix Terminal Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2400&pause=800&color=00FF41&background=0D1117&center=true&vCenter=true&width=650&lines=%3E+whoami+-%3E+coder%2C+cybersec+%26+ai+explorer;%3E+breaking+systems+to+build+them+stronger;%3E+fueled+by+linux%2C+python+%26+curiosity" alt="Hacker Terminal" />
 
 <br />
 
